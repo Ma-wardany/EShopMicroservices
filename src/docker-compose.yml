@@ -38,9 +38,22 @@ services:
       context: .
       dockerfile: Services/Ordering/Ordering.API/Dockerfile
 
+  yarpapigetways:
+    image: ${DOCKER_REGISTRY-}yarpapigetways
+    build:
+      context: .
+      dockerfile: ApiGetways/YarpApiGetways/Dockerfile
+ 
+  shopping.web:
+    image: ${DOCKER_REGISTRY-}shoppingweb
+    build:
+      context: .
+      dockerfile: WebApps/Shopping.Web/Dockerfile
+
 volumes:
   postgres_catalog:
   postgres_basket:
+
 
 
 
